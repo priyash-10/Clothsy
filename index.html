@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLothsy - Trends at your Doorstep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--HEADER & NAVIGATION -->
+  <header class="header">
+    <nav class="container d-flex justify-between align-center">
+      <div class="logo">
+        <img src="assets/Logo.png" alt="Clothsy Logo" class="logo-img">
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#featured" class="nav-link">Shop</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <button class="icon-btn cart-btn" title="Shopping Cart">
+          🛒
+          <span class="cart-count" style="display: none;">0</span>
+        </button>
+        <button class="icon-btn theme-toggle" title="Toggle theme" aria-label="Toggle theme">🌙</button>
+        <div class="user-profile" title="User Profile">👤</div>
+      </div>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-tag">Trade-in-offer</div>
+        <h1 class="hero-title">
+          Super value deals
+          <br>
+          <span>On all products</span>
+        </h1>
+        <p class="hero-subtitle">Save more with coupons & up to 70% off!</p>
+        
+        <div>
+          <button class="cta-button">Shop Now</button>
+          <button class="cta-button secondary">View Collection</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">10M+</div>
+            <div class="stat-label">Products Sold</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">25+</div>
+            <div class="stat-label">Brands</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="assets/hero2.png" alt="Premium Fashion Model">
+        <div class="badge">NEW</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS SECTION -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Products</h2>
+        <p class="section-subtitle">Summer Collection New Modern Design</p>
+      </div>
+
+      <div class="products-grid"></div>
+
+      <div class="view-all-container">
+        <button class="view-all-btn">View All Products</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES SECTION -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop by Category</h2>
+        <p class="section-subtitle">Explore our amazing collection</p>
+      </div>
+      
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-image">
+            <img src="assets/f1.jpg" alt="Shirts">
+          </div>
+          <div class="category-info">
+            <h3>Shirts & Tops</h3>
+            <p>120+ Products</p>
+            <a href="#" class="category-link">Shop Now →</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="assets/n6.jpg" alt="Pants">
+          </div>
+          <div class="category-info">
+            <h3>Pants & Jeans</h3>
+            <p>85+ Products</p>
+            <a href="#" class="category-link">Shop Now →</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://image-cdn.ubuy.com/prijouhe-men-s-winter-coats-down-jackets/400_400_100/6941738c6196092048071b1a.jpg" alt="Jackets">
+          </div>
+          <div class="category-info">
+            <h3>Jackets & Coats</h3>
+            <p>65+ Products</p>
+            <a href="#" class="category-link">Shop Now →</a>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <div class="category-image">
+            <img src="https://panaxmart.com/cdn/shop/articles/Jewelry-laydown-two.jpg?v=1695801014&width=1920" alt="Accessories">
+          </div>
+          <div class="category-info">
+            <h3>Accessories</h3>
+            <p>200+ Products</p>
+            <a href="#" class="category-link">Shop Now →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section class="why-choose-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Clothsy?</h2>
+        <p class="section-subtitle">We deliver excellence in every aspect</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Fast Shipping</h3>
+          <p>Free shipping on orders over $50. Delivery within 5-7 business days.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Secure Payment</h3>
+          <p>100% secure transactions with encrypted payment gateway protection.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">↩️</div>
+          <h3>Easy Returns</h3>
+          <p>30-day return policy. No questions asked. Full refund guaranteed.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⭐</div>
+          <h3>Premium Quality</h3>
+          <p>All products carefully selected from top international brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION-->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Customers Say</h2>
+        <p class="section-subtitle">Real reviews from real customers</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">
+              <img src="assets/1.png" alt="John Doe">
+            </div>
+            <div class="customer-info">
+              <h4>John Doe</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="testimonial-text">"Amazing quality products and fast shipping! I'm so impressed with my purchase. Definitely ordering again!"</p>
+          <span class="verified-badge">✓ Verified Purchase</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">
+              <img src="assets/3.png" alt="Sarah Miller">
+            </div>
+            <div class="customer-info">
+              <h4>Sarah Miller</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="testimonial-text">"Customer service is excellent! They helped me find the perfect size and the return process was hassle-free."</p>
+          <span class="verified-badge">✓ Verified Purchase</span>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <div class="avatar">
+              <img src="assets/2.png" alt="Michael Johnson">
+            </div>
+            <div class="customer-info">
+              <h4>Michael Johnson</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="testimonial-text">"Best online shopping experience ever! The style and quality are unmatched. Highly recommended!"</p>
+          <span class="verified-badge">✓ Verified Purchase</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOTIONAL BANNER -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <div class="promo-text">
+        <h2>Summer Collection 2026</h2>
+        <p>Get up to 50% off on selected items</p>
+        <button class="cta-button">Shop Now</button>
+      </div>
+      <div class="promo-image">
+        <img src="assets/Summer 2.0.png" alt="Summer Collection">
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOPPING CART SIDEBAR -->
+  <div class="cart-overlay"></div>
+  <aside class="cart-sidebar">
+    <div class="cart-header">
+      <span>Shopping Cart</span>
+      <button class="cart-close">✕</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-summary"></div>
+  </aside>
+
+  <!--  FOOTER  -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>About Clothsy</h4>
+        <p style="margin-bottom: 1rem;">Discover premium fashion at unbeatable prices. We bring you the best in style and quality.</p>
+        <div class="social-links">
+          <div class="social-icon">f</div>
+          <div class="social-icon">𝕏</div>
+          <div class="social-icon">📷</div>
+          <div class="social-icon">▶</div>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#featured">Shop</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p style="margin-bottom: 1rem; font-size: 0.9rem;">Subscribe to get special offers and updates!</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Clothsy Fashion. All rights reserved.</p>
+      <div class="footer-credits">
+        <a href="#">Privacy Policy</a>
+        <span>|</span>
+        <a href="#">Terms of Service</a>
+        <span>|</span>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS  -->
+  <div id="page-modal" class="page-modal" aria-hidden="true">
+    <div class="page-modal-overlay" data-action="close"></div>
+    <div class="page-modal-card" role="dialog" aria-modal="true" aria-labelledby="page-modal-title">
+      <button class="page-modal-close" aria-label="Close" data-action="close">✕</button>
+      <div class="page-modal-inner">
+        <h2 id="page-modal-title" class="page-modal-title"></h2>
+        <div class="page-modal-content"></div>
+      </div>
+    </div>
+  </div>
+  <script src="js/utils.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

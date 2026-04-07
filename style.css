@@ -1,0 +1,13 @@
+/* 
+   MAIN STYLESHEET - IMPORTS ALL SECTIONS
+ */
+
+/* Import all section stylesheets */
+@import url('styles/global.css');
+@import url('styles/header.css');
+@import url('styles/hero.css');
+@import url('styles/products.css');
+@import url('styles/sections.css');
+@import url('styles/footer.css');
+@import url('styles/cart.css');
+
